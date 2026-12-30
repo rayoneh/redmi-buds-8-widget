@@ -5,4 +5,5 @@ t/
 *.keystore
 *.p12
 *.apk
+!apk/*.apk
 *.class

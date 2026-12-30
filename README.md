@@ -2,7 +2,7 @@
 
 Veja a bateria do Redmi Buds 8 e troque o modo de ruído direto da tela inicial do Android, sem abrir app nenhum.
 
-**[⬇️ Baixar o APK](https://github.com/rayoneh/redmi-buds-8-widget/releases/latest)** · **[English below](#english)**
+**[⬇️ Baixar o APK 1.1](https://github.com/rayoneh/redmi-buds-8-widget/raw/main/apk/Widget-Buds-8-1.1.apk)** · **[English below](#english)**
 
 ![Ilustração do widget nos temas claro e escuro, com bateria, botões de música e modos de ruído](docs/ilustracao-widget.png)
 
@@ -46,7 +46,7 @@ Não tem anúncio nem conta, e o app nem pede permissão de internet.
 ## Como instalar
 
 1. Pareie o fone com o celular nas configurações de Bluetooth, se ainda não fez isso.
-2. Baixe o arquivo `.apk` na [página de versões](https://github.com/rayoneh/redmi-buds-8-widget/releases/latest).
+2. No celular, [baixe o APK](https://github.com/rayoneh/redmi-buds-8-widget/raw/main/apk/Widget-Buds-8-1.1.apk).
 3. Abra o arquivo. Se o Android pedir, permita instalar apps dessa fonte.
 4. Abra o **Widget Buds 8** e permita o acesso a aparelhos próximos. É assim que ele fala com o fone.
 5. Toque em **Pôr o widget na tela**. Se não aparecer nada, segure um espaço vazio da tela inicial, toque em **Widgets** e procure Widget Buds 8.
@@ -58,7 +58,8 @@ Não tem anúncio nem conta, e o app nem pede permissão de internet.
 - Com **Manter ligado ao fone** ativo, aparece um aviso fixo e sem som nas notificações. É ele que deixa a bateria se atualizar sozinha.
 - Se o app da Xiaomi parar de controlar o fone, desligue **Manter ligado ao fone**.
 - Se o controle do fone não abrir no seu aparelho, o app tenta mostrar pelo menos a bateria.
-- Ele não está na Play Store e não se atualiza sozinho. As versões novas saem aqui.
+- Ele não está na Play Store e não se atualiza sozinho. As versões novas saem na pasta [apk](apk).
+- SHA-256 do APK 1.1: `31e6cd214b555b2bdbfbaeb63f62a598126d6725e34975790f8d45f9e4a4ac41`
 
 ## Testou em outro celular ou fone?
 
@@ -99,7 +100,7 @@ Xiaomi, Redmi, POCO e HyperOS são marcas dos seus donos. Use por sua conta e ri
 
 Check your Redmi Buds 8 battery and switch the noise mode right from the Android home screen, without opening any app.
 
-**[⬇️ Download the APK](https://github.com/rayoneh/redmi-buds-8-widget/releases/latest)**
+**[⬇️ Download the APK 1.1](https://github.com/rayoneh/redmi-buds-8-widget/raw/main/apk/Widget-Buds-8-1.1.apk)**
 
 *The picture at the top is an illustration, not a screenshot.*
 
@@ -141,7 +142,7 @@ No ads and no account, and the app doesn't even request the internet permission.
 ## How to install
 
 1. Pair the earbuds with your phone in the Bluetooth settings, if you haven't yet.
-2. Download the `.apk` file from the [releases page](https://github.com/rayoneh/redmi-buds-8-widget/releases/latest).
+2. On your phone, [download the APK](https://github.com/rayoneh/redmi-buds-8-widget/raw/main/apk/Widget-Buds-8-1.1.apk).
 3. Open the file. If Android asks, allow installing apps from that source.
 4. Open **Widget Buds 8** and allow access to nearby devices. That is how it talks to the earbuds.
 5. Tap **Pôr o widget na tela** (add the widget). If nothing shows up, long-press an empty spot on the home screen, tap **Widgets** and look for Widget Buds 8.
@@ -153,7 +154,8 @@ No ads and no account, and the app doesn't even request the internet permission.
 - While **Manter ligado ao fone** (stay connected to the earbuds) is on, a silent, permanent notification is shown. It is what lets the battery refresh by itself.
 - If the Xiaomi app stops controlling the earbuds, turn **Manter ligado ao fone** off.
 - If the earbuds' controls can't be opened on your device, the app tries to show at least the battery.
-- It isn't on the Play Store and doesn't update itself. New versions are published here.
+- It isn't on the Play Store and doesn't update itself. New versions are published in the [apk](apk) folder.
+- SHA-256 of APK 1.1: `31e6cd214b555b2bdbfbaeb63f62a598126d6725e34975790f8d45f9e4a4ac41`
 
 ## Tried another phone or earbuds?
 
