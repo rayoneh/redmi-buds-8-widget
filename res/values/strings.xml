@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Widget Buds 8</string>
+    <string name="fone">Redmi Buds 8</string>
+    <string name="cancela">ANC</string>
+    <string name="ambiente">Ambiente</string>
+    <string name="desligado">Desligado</string>
+    <string name="anterior">Música anterior</string>
+    <string name="toca">Tocar ou pausar</string>
+    <string name="proxima">Próxima música</string>
+    <string name="atualizar">Atualizar a bateria</string>
+</resources>

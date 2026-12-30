@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#F2F3F5</color><color name="cartao">#FFFFFF</color><color name="texto">#16181C</color>
+    <color name="texto2">#626873</color><color name="trilho">#E3E5E9</color><color name="botao">#EEF0F3</color>
+    <color name="destaque">#0B66D8</color><color name="destaque_fundo">#D8E7FB</color><color name="alerta">#B3261E</color>
+</resources>

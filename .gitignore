@@ -1,0 +1,8 @@
+saida/
+chave/
+t/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.class

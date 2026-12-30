@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/fundo_widget" android:orientation="vertical" android:paddingStart="14dp" android:paddingEnd="14dp"
+    android:paddingTop="8dp" android:paddingBottom="10dp" android:gravity="center_vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <LinearLayout android:id="@+id/topo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/nome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fone"
+                android:textColor="@color/texto" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+            <TextView android:id="@+id/situacao" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Toque pra abrir"
+                android:textColor="@color/texto2" android:textSize="11sp" android:maxLines="1" android:ellipsize="end"/>
+        </LinearLayout>
+        <ImageView android:id="@+id/anterior" android:layout_width="38dp" android:layout_height="36dp" android:padding="8dp"
+            android:src="@drawable/ic_anterior" android:contentDescription="@string/anterior"/>
+        <ImageView android:id="@+id/toca" android:layout_width="38dp" android:layout_height="36dp" android:padding="8dp"
+            android:src="@drawable/ic_toca" android:contentDescription="@string/toca"/>
+        <ImageView android:id="@+id/proxima" android:layout_width="38dp" android:layout_height="36dp" android:padding="8dp"
+            android:src="@drawable/ic_proxima" android:contentDescription="@string/proxima"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/baterias" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:contentDescription="@string/atualizar" android:baselineAligned="false">
+        <LinearLayout android:id="@+id/b1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="0dp" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/b1_rotulo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Esq." android:textColor="@color/texto2" android:textSize="12sp" android:maxLines="1"/>
+                <ImageView android:id="@+id/b1_raio" android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_raio" android:visibility="gone"/>
+                <TextView android:id="@+id/b1_valor" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="--" android:textColor="@color/texto" android:textSize="15sp" android:textStyle="bold" android:maxLines="1"/>
+            </LinearLayout>
+            <ProgressBar android:id="@+id/b1_barra" style="@android:style/Widget.ProgressBar.Horizontal" android:layout_width="match_parent"
+                android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progressDrawable="@drawable/barra"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/b2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="14dp" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/b2_rotulo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Dir." android:textColor="@color/texto2" android:textSize="12sp" android:maxLines="1"/>
+                <ImageView android:id="@+id/b2_raio" android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_raio" android:visibility="gone"/>
+                <TextView android:id="@+id/b2_valor" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="--" android:textColor="@color/texto" android:textSize="15sp" android:textStyle="bold" android:maxLines="1"/>
+            </LinearLayout>
+            <ProgressBar android:id="@+id/b2_barra" style="@android:style/Widget.ProgressBar.Horizontal" android:layout_width="match_parent"
+                android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progressDrawable="@drawable/barra"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/b3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="14dp" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/b3_rotulo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Estojo" android:textColor="@color/texto2" android:textSize="12sp" android:maxLines="1"/>
+                <ImageView android:id="@+id/b3_raio" android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_raio" android:visibility="gone"/>
+                <TextView android:id="@+id/b3_valor" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="--" android:textColor="@color/texto" android:textSize="15sp" android:textStyle="bold" android:maxLines="1"/>
+            </LinearLayout>
+            <ProgressBar android:id="@+id/b3_barra" style="@android:style/Widget.ProgressBar.Horizontal" android:layout_width="match_parent"
+                android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progressDrawable="@drawable/barra"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/modos" android:layout_width="match_parent" android:layout_height="36dp" android:layout_marginTop="10dp" android:baselineAligned="false">
+        <LinearLayout android:id="@+id/m1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="0dp" android:background="@drawable/pilula" android:gravity="center" android:orientation="horizontal">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_cancela"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                android:text="@string/cancela" android:textColor="@color/texto" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/m2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:background="@drawable/pilula" android:gravity="center" android:orientation="horizontal">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_ambiente"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                android:text="@string/ambiente" android:textColor="@color/texto" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/m0" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:background="@drawable/pilula" android:gravity="center" android:orientation="horizontal">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_desligado"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                android:text="@string/desligado" android:textColor="@color/texto" android:textSize="12sp" android:maxLines="1"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,47 @@
+Widget Buds 8
+Copyright (C) 2026 rayoneh
+
+Este programa é software livre: você pode redistribuí-lo e/ou modificá-lo sob os
+termos da GNU Affero General Public License, versão 3 ou (a seu critério) qualquer
+versão posterior, publicada pela Free Software Foundation. Ele é distribuído na
+esperança de ser útil, mas SEM NENHUMA GARANTIA. Veja o arquivo LICENSE.
+
+This program is free software: you can redistribute it and/or modify it under the
+terms of the GNU Affero General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later version.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the LICENSE file for more details.
+
+----------------------------------------------------------------------
+Código de outros projetos / Code from other projects
+
+1. redmi-buds-bar, de/by ChristianVeneko
+   https://github.com/ChristianVeneko/redmi-buds-bar
+   Licença/License: AGPL-3.0-or-later
+   Portado de Swift para Java, com mudanças, em 2026-12-30 / Ported from Swift to
+   Java, with changes, on 2026-12-30:
+   - src/app/fonebuds8/proto/Autenticacao.java
+   - src/app/fonebuds8/proto/Fone.java
+   - src/app/fonebuds8/proto/Quadro.java
+   - src/app/fonebuds8/proto/Estado.java
+   Quadros de teste copiados de / Test frames copied from Fixtures.swift:
+   - test/Testes.java
+
+2. Gadgetbridge
+   https://codeberg.org/Freeyourgadget/Gadgetbridge
+   Copyright (C) 2024 Jonathan Gobbo e colaboradores do Gadgetbridge / and the
+   Gadgetbridge contributors
+   Licença/License: AGPL-3.0
+   É a origem do protocolo portado pelo redmi-buds-bar / It is the origin of the
+   protocol ported by redmi-buds-bar.
+
+Referência, sem código copiado / Reference, no code copied:
+- xearbudsd, de/by shad1k2: https://github.com/shad1k2/xearbudsd
+  Identificadores do serviço Bluetooth de baixa energia / Bluetooth Low Energy
+  service identifiers (AF00, AF05, AF06).
+
+----------------------------------------------------------------------
+App não oficial, sem ligação com a Xiaomi. Xiaomi, Redmi, POCO e HyperOS são marcas
+dos seus donos. / Unofficial app, not affiliated with Xiaomi. Xiaomi, Redmi, POCO and
+HyperOS are trademarks of their respective owners.
